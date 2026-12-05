@@ -1,0 +1,19 @@
+{
+  "name": "simple-lightbox",
+  "version": "1.0.0",
+  "description": "Creating a project using Parcel, Node.js, SimpleLightbox",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aleks-martyn/simple-lightbox-js.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/aleks-martyn/simple-lightbox-js/issues"
+  },
+  "homepage": "https://github.com/aleks-martyn/simple-lightbox-js#readme"
+}
