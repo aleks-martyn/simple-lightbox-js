@@ -1,2 +1,2 @@
 # simple-lightbox-js
-Creating a project using Parcel, Node.js, SimpleLightbox
+Creating a project using Node.js, Webpack, SimpleLightbox
