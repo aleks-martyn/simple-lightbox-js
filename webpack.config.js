@@ -5,8 +5,18 @@ export default {
   output: {
     filename: 'bundle.js',
   },
-  mode: 'development',
   module: {
-    rules: [{ test: /\.scss$/, use: 'sass-loader', type: 'css/auto' }],
+    rules: [
+      {
+        test: /\.s[ac]ss$/i,
+        use: ['sass-loader'],
+        type: 'css/auto',
+      },
+      {
+        test: /\.(?:js|mjs|cjs)$/,
+        exclude: /node_modules/,
+        use: ['babel-loader'],
+      },
+    ],
   },
 };
