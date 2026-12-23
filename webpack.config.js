@@ -8,9 +8,10 @@ export default {
   module: {
     rules: [
       {
-        test: /\.s[ac]ss$/i,
+        test: /\.scss$/i,
         use: ['sass-loader'],
         type: 'css/auto',
+        parser: { exportType: 'style' },
       },
       {
         test: /\.(?:js|mjs|cjs)$/,
